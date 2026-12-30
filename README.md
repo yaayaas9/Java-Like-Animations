@@ -4,6 +4,8 @@ A Bedrock resource pack that makes held items look and swing like Minecraft: Jav
 
 **This is NOT a fork of Blurry's Crossplay Animations.** It's a separate pack and has none of Blurry's files in it. See [Credits](#credits).
 
+**Goes well with [Cooldown Bar Timing](https://github.com/yaayaas9/Cooldown-Bar-Timing).** This pack does the item animations, and that one brings Geyser's attack cooldown bar closer to Java's timing. For the full Java-like feel, get both. They work together, in any order.
+
 ## What it changes
 
 - How swords, axes and the mace are held
