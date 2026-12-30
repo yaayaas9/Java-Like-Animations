@@ -1,0 +1,64 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.jla.spyglass",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 1.5,
+        "visible_bounds_offset": [
+          0,
+          0.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "spyglass",
+          "binding": "q.item_slot_to_bone_name(q.item_remaining_use_duration(c.item_slot) > 0.0f ? 'head' : c.item_slot)",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -11.1,
+                -0.1,
+                -0.1
+              ],
+              "size": [
+                6.2,
+                2.2,
+                2.2
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -5,
+                0,
+                0
+              ],
+              "size": [
+                5,
+                2,
+                2
+              ],
+              "uv": [
+                0,
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

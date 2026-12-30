@@ -1,0 +1,101 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.jla.empty_hand": {
+      "loop": true,
+      "bones": {
+        "rightArm": {
+          "position": [
+            0.1008,
+            1.6778,
+            -0.6798
+          ],
+          "rotation": [
+            0.017,
+            10.1278,
+            1.6461
+          ]
+        }
+      }
+    },
+    "animation.jla.cooldown": {
+      "loop": true,
+      "bones": {
+        "rightArm": {
+          "position": [
+            0,
+            "-math.max(0.0, 10.24 * (1.0 - v.jla_height) - 10.0 * (1.0 - variable.player_arm_height))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.jla.first_person_swing": {
+      "loop": true,
+      "bones": {
+        "rightArm": {
+          "position": [
+            "v.jla_px",
+            "v.jla_py",
+            "v.jla_pz"
+          ],
+          "rotation": [
+            "v.jla_rx",
+            "v.jla_ry",
+            "v.jla_rz"
+          ]
+        }
+      }
+    },
+    "animation.jla.third_person_swing": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "rotation": [
+            0,
+            "(math.sin(360.0 * math.sqrt(variable.attack_time)) - math.sin(360.0 * math.sqrt((variable.left_arm_attack_time ?? 0.0)))) * 11.45916",
+            0
+          ]
+        },
+        "rightarm": {
+          "rotation": [
+            "-57.29578 * (math.sin((1.0 - math.pow(1.0 - variable.attack_time, 4)) * 180.0) * 1.2 - math.sin(variable.attack_time * 180.0) * (query.target_x_rotation * 0.0174533 - 0.7) * 0.75)",
+            "math.sin(360.0 * math.sqrt(variable.attack_time)) * 22.91831",
+            "math.sin(variable.attack_time * 180.0) * -22.91831"
+          ]
+        },
+        "leftarm": {
+          "rotation": [
+            "math.sin(360.0 * math.sqrt(variable.attack_time)) * 11.45916 + (-57.29578 * (math.sin((1.0 - math.pow(1.0 - (variable.left_arm_attack_time ?? 0.0), 4)) * 180.0) * 1.2 - math.sin((variable.left_arm_attack_time ?? 0.0) * 180.0) * (query.target_x_rotation * 0.0174533 - 0.7) * 0.75))",
+            "math.sin(360.0 * math.sqrt((variable.left_arm_attack_time ?? 0.0))) * -22.91831",
+            "math.sin((variable.left_arm_attack_time ?? 0.0) * 180.0) * 22.91831"
+          ]
+        }
+      }
+    },
+    "animation.jla.block_main_hand": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "rotation": [
+            "this * -0.5 - 54.0 + math.clamp(query.target_x_rotation, -80.0, 25.0)",
+            "-30.0 + math.clamp(query.target_y_rotation, -30.0, 30.0) - this",
+            "-this"
+          ]
+        }
+      }
+    },
+    "animation.jla.block_off_hand": {
+      "loop": true,
+      "bones": {
+        "leftarm": {
+          "rotation": [
+            "this * -0.5 - 54.0 + math.clamp(query.target_x_rotation, -80.0, 25.0)",
+            "30.0 + math.clamp(query.target_y_rotation, -30.0, 30.0) - this",
+            "-this"
+          ]
+        }
+      }
+    }
+  }
+}

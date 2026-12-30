@@ -1,0 +1,41 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.jla.hold_tool": {
+      "loop": true,
+      "bones": {
+        "held": {
+          "position": [
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? -17.372 : -6.567) : 0.0",
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? 31.262 : 23.876) : 21.5",
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? 11.814 : -2.364) : -7.0"
+          ],
+          "rotation": [
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? -90.0 : 152.408) : 90.0",
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? -65.0 : -8.377) : -55.0",
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? 90.0 : 22.85) : 90.0"
+          ],
+          "scale": "c.is_first_person ? 0.72533 : 0.85"
+        }
+      }
+    },
+    "animation.jla.hold_mace": {
+      "loop": true,
+      "bones": {
+        "held": {
+          "position": [
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? -16.166 : -5.821) : 0.0",
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? 31.049 : 24.21) : 22.0",
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? 12.166 : -3.341) : -7.0"
+          ],
+          "rotation": [
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? -90.0 : 152.408) : 90.0",
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? -65.0 : -8.377) : -55.0",
+            "c.is_first_person ? (c.item_slot == 'off_hand' ? 90.0 : 22.85) : 90.0"
+          ],
+          "scale": "c.is_first_person ? 0.96 : 1"
+        }
+      }
+    }
+  }
+}

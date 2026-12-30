@@ -1,0 +1,50 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.jla.held_item",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "held",
+          "binding": "q.item_slot_to_bone_name(c.item_slot)",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "texture_meshes": [
+            {
+              "texture": "default",
+              "local_pivot": [
+                8,
+                0.5,
+                8
+              ],
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "rotation": [
+                90.0,
+                0.0,
+                180.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.shield.wield_main_hand_first_person": {
+      "loop": true,
+      "bones": {
+        "shield": {
+          "position": [
+            11.521,
+            28.642,
+            5.71
+          ],
+          "rotation": [
+            81.212,
+            66.211,
+            -53.161
+          ],
+          "scale": 1.33333
+        }
+      }
+    },
+    "animation.shield.wield_off_hand_first_person": {
+      "loop": true,
+      "bones": {
+        "shield": {
+          "position": [
+            -14.825,
+            -13.951,
+            "variable.is_using_bow ? -40.0 : 7.352"
+          ],
+          "rotation": [
+            180.0,
+            0.0,
+            175.0
+          ],
+          "scale": 1.33333
+        }
+      }
+    },
+    "animation.shield.wield_main_hand_first_person_blocking": {
+      "loop": true,
+      "bones": {
+        "shield": {
+          "position": [
+            10.229,
+            26.024,
+            3.496
+          ],
+          "rotation": [
+            83.623,
+            56.296,
+            -50.421
+          ],
+          "scale": 1.33333
+        }
+      }
+    },
+    "animation.shield.wield_off_hand_first_person_blocking": {
+      "loop": true,
+      "bones": {
+        "shield": {
+          "position": [
+            -14.256,
+            -10.477,
+            "variable.is_using_bow ? -40.0 : 8.419"
+          ],
+          "rotation": [
+            -180.0,
+            0.0,
+            -175.0
+          ],
+          "scale": 1.33333
+        }
+      }
+    },
+    "animation.shield.wield_third_person": {
+      "loop": true,
+      "bones": {
+        "shield": {
+          "position": [
+            "c.item_slot == 'main_hand' ? (variable.is_blocking_main_hand ? -0.534 : -1.0) : (variable.is_blocking_off_hand ? -0.967 : -1.0)",
+            "c.item_slot == 'main_hand' ? (variable.is_blocking_main_hand ? -2.196 : 9.5) : (variable.is_blocking_off_hand ? -2.478 : 9.5)",
+            "c.item_slot == 'main_hand' ? (variable.is_blocking_main_hand ? 6.295 : 8.5) : (variable.is_blocking_off_hand ? 5.514 : 8.5)"
+          ],
+          "rotation": [
+            "c.item_slot == 'main_hand' ? (variable.is_blocking_main_hand ? 47.814 : 90.0) : (variable.is_blocking_off_hand ? 47.814 : 90.0)",
+            "c.item_slot == 'main_hand' ? (variable.is_blocking_main_hand ? 17.388 : 0.0) : (variable.is_blocking_off_hand ? -17.388 : 0.0)",
+            "c.item_slot == 'main_hand' ? (variable.is_blocking_main_hand ? 18.249 : 90.0) : (variable.is_blocking_off_hand ? -18.249 : -90.0)"
+          ],
+          "scale": 1.0
+        }
+      }
+    }
+  }
+}

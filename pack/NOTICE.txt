@@ -1,0 +1,10 @@
+Java-Like Animations by Yousef
+
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+
+These files are Mojang's, or are based on Mojang's, and stay theirs:
+- entity/player.entity.json (Minecraft's player file, with this pack's swing and cooldown added)
+- render_controllers/player.render_controllers.json
+- attachables/spyglass.json, models/entity/spyglass.geo.json and animations/spyglass.animation.json
+
+The poses were worked out from the numbers Minecraft: Java Edition uses.
