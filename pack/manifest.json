@@ -2,11 +2,11 @@
   "format_version": 2,
   "header": {
     "name": "Java-Like Animations",
-    "description": "Made by Yousef. Java-style holding, swinging, cooldown and shield for Bedrock players on Geyser.",
+    "description": "Made by Yousef. Java-style holding, swinging, cooldown and shield for Bedrock players on Geyser, with a cooldown bar based on GeyserMC's.",
     "uuid": "7c0d5e0e-6a0f-4b6c-9d3b-51c5a1f0e2a7",
     "version": [
       0,
-      1,
+      2,
       0
     ],
     "min_engine_version": [
@@ -21,7 +21,7 @@
       "uuid": "e2a4c9b1-3f57-4d08-8a66-0d9be7714c35",
       "version": [
         0,
-        1,
+        2,
         0
       ]
     }

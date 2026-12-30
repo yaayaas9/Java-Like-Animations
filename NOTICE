@@ -7,6 +7,8 @@ These files are Mojang's, or are based on Mojang's, and stay theirs:
 - render_controllers/player.render_controllers.json
 - attachables/spyglass.json, models/entity/spyglass.geo.json and animations/spyglass.animation.json
 
+ui/attack_indicator/ui.json is GeyserMC's cooldown bar from GeyserIntegratedPack, with its timing changed. It is under the MIT license, whose notice is in LICENSE-GEYSER.
+
 The poses were worked out from the numbers Minecraft: Java Edition uses.
 
 The GPL 3.0 license in this repository covers only the author's own work, not the Mojang files above.
